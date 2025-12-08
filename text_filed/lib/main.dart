@@ -46,7 +46,7 @@ void copyText() {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.teal,
-        title: Text('ASSIGNMENT'),
+        title: Text('TextFiled'),
       ),
      body: Padding(
         padding: const EdgeInsets.all(20),
